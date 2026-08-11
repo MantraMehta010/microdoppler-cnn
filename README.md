@@ -173,6 +173,12 @@ Bird  Prob : 0.0269
 
 ---
 
+## Contributors
+
+The project was done the following people - Mantra Mehta, Manthan Kashyap Datta, Gautam Singhvie, Neerav Krishna, Neeharika Maram, Darshil Chauhan.
+
+---
+
 ## References
 
 1. DIAT-µSAT Dataset — https://ieee-dataport.org/documents/diat-%C2%B5sat-microdoppler-signature-dataset-small-unmanned-aerial-vehicle-suav
